@@ -36,23 +36,37 @@ Existem atualmente 4 *Tiers* de gema
 
 ---
 
-Para obter uma gema, é necessário 5 diamantes em formato de cruz, em uma bancada de trabalho 
+### Crafting
+
+- Tier I
+
+**( 5x Diamantes )**
+
 ![image](https://user-images.githubusercontent.com/63376112/170870494-c54323e3-5979-4980-8bca-9d8ad85f5fe6.png)
 
+- Tier II
 
-Para obter uma gema de *Tier II*, o jogador precisa jogar uma gema de *Tier I* no chão, e combiná-la com uma **Barra de Netherita**
+**( 1x Gema Tier I )**
+
+**( 1x Barra de Netherita )**
 
 ![image](https://user-images.githubusercontent.com/63376112/170870569-2232706a-834b-45fa-bfe9-d0dfaea8fc96.png)
 ![image](https://user-images.githubusercontent.com/63376112/170870590-4181f9d9-53e7-475b-b5d0-ff2cc5ca6925.png)
 
+- Tier III
 
-Para obter uma gema de *Tier III*, o jogador precisa jogar uma gema de *Tier II* no chão, e combiná-a com um **Bloco de Netherita**
+**( 1x Gema Tier II )**
+
+**( 1x Bloco de Netherita )**
 
 ![image](https://user-images.githubusercontent.com/63376112/170870670-6c3bdef2-4a33-4b91-8a8c-4a768465049d.png)
 ![image](https://user-images.githubusercontent.com/63376112/170870682-13662a94-d626-4e6f-aa59-9e0969141f82.png)
 
+- Tier IV
 
-Para obter uma gema de *Tier IV*, o jogador precisa jogar uma gema de *Tier III* no chão, e combiná-la com **5 Maçãs Douradas Encantadas** 
+**( 1x Gema Tier III )**
+
+**( 5x Maçãs Douradas Encantadas )**
 
 ![image](https://user-images.githubusercontent.com/63376112/170870776-b49fa9ee-8607-4916-a008-f8408483c249.png)
 ![image](https://user-images.githubusercontent.com/63376112/170870800-6bf53f19-4ea9-43c5-a666-0f1d933f4bd1.png)
@@ -70,6 +84,17 @@ Existem 2 tipos de Separadores de Gemas:
 2. Separador de Gema de Diamante
 
 ![image](https://user-images.githubusercontent.com/63376112/170871373-4a1b116c-6414-45e1-8a6b-bb0aa0d9ee9b.png)
+
+
+### Craftings
+
+- Separador de Gemas de Ferro
+
+**( 4x Pepitas de Ferro )**
+
+**( 1x Barra de Ferro )**
+
+
 
 ## Créditos
 
