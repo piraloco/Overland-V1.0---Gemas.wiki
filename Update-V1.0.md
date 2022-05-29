@@ -22,16 +22,16 @@ Dois tipos novos de itens foram adicionados:
 
 Existem atualmente 4 *Tiers* de gema
 
-- Tier I:
+1. Tier I:
 ![image](https://user-images.githubusercontent.com/63376112/170870276-dd7c7767-3e0f-44df-a129-a9fd31995b95.png)
 
-- Tier II:
+2. Tier II:
 ![image](https://user-images.githubusercontent.com/63376112/170870301-0e398e72-9c7e-408e-ae17-8e42dd7358fd.png)
 
-- Tier III:
+3. Tier III:
 ![image](https://user-images.githubusercontent.com/63376112/170870328-6cdcc70a-9dec-40d9-835c-97baef18108d.png)
 
-- Tier IV:
+4. Tier IV:
 ![image](https://user-images.githubusercontent.com/63376112/170870373-5b5798d4-7edf-4c13-924e-f4503d87a499.png)
 
 ---
@@ -56,6 +56,12 @@ Para obter uma gema de *Tier IV*, o jogador precisa jogar uma gema de *Tier III*
 
 ![image](https://user-images.githubusercontent.com/63376112/170870776-b49fa9ee-8607-4916-a008-f8408483c249.png)
 ![image](https://user-images.githubusercontent.com/63376112/170870800-6bf53f19-4ea9-43c5-a666-0f1d933f4bd1.png)
+
+## Separadores de Gemas
+
+Ao combinar uma gema com um **Separador de Gemas**, é retornado uma gema de *Tier* inferior, e parte dos recursos usados para a gema. A quantidade de recursos que são reembolsados depende do material do **Separador de Gemas**
+
+Existem 2 tipos de Separadores de Gemas:
 
 
 ## Créditos:
