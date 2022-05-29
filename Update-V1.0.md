@@ -106,6 +106,8 @@ Existem 2 tipos de Separadores de Gemas:
 
 ---
 
+### Usos
+
 ![image](https://user-images.githubusercontent.com/63376112/170872563-6b2f4984-1d8e-4729-ab67-1b675974a0ff.png) 
 ![image](https://user-images.githubusercontent.com/63376112/170872729-02e76263-7860-4650-8747-0c128294eee2.png)
 ![image](https://user-images.githubusercontent.com/63376112/170872534-2a271edd-3daf-4059-bf6d-db6d6585e2ab.png) 
