@@ -126,13 +126,46 @@ Existem 2 tipos de Separadores de Gemas:
 
 ---
 
-![image](https://user-images.githubusercontent.com/63376112/170873219-6f2be0f0-b17a-4052-b8a9-4f2f601dc5d7.png)
+![image](https://user-images.githubusercontent.com/63376112/170873623-e50baf67-2baa-4721-9b86-d92d7df91cd4.png)
 ![image](https://user-images.githubusercontent.com/63376112/170872729-02e76263-7860-4650-8747-0c128294eee2.png)
 ![image](https://user-images.githubusercontent.com/63376112/170872534-2a271edd-3daf-4059-bf6d-db6d6585e2ab.png) 
 ![image](https://user-images.githubusercontent.com/63376112/170872808-7b537575-afec-404e-ad3d-aeea6205256e.png)
 ![image](https://user-images.githubusercontent.com/63376112/170872908-cea03f95-6e9c-4cec-95d0-3c589c0c3005.png)
 ![image](https://user-images.githubusercontent.com/63376112/170872724-a89a8bcc-2f11-4490-a084-59aca513ece9.png)
-![image](https://user-images.githubusercontent.com/63376112/170873258-24202d0b-f566-441d-ac9c-b8471b0f8580.png)
+![image](https://user-images.githubusercontent.com/63376112/170873669-9dc9f0a6-096d-4e4b-8024-b80f9a36ca50.png)
+
+
+---
+
+![image](https://user-images.githubusercontent.com/63376112/170872563-6b2f4984-1d8e-4729-ab67-1b675974a0ff.png) 
+![image](https://user-images.githubusercontent.com/63376112/170872729-02e76263-7860-4650-8747-0c128294eee2.png)
+![image](https://user-images.githubusercontent.com/63376112/170873469-9fba760b-d4b2-4188-8693-0502ccdbf403.png)
+![image](https://user-images.githubusercontent.com/63376112/170872808-7b537575-afec-404e-ad3d-aeea6205256e.png)
+![image](https://user-images.githubusercontent.com/63376112/170872603-677998de-6074-4474-ab8b-8c1d692a5f53.png) 
+![image](https://user-images.githubusercontent.com/63376112/170872724-a89a8bcc-2f11-4490-a084-59aca513ece9.png)
+![image](https://user-images.githubusercontent.com/63376112/170873427-1968361d-966b-4214-a661-0ae5f07b0d28.png)
+
+---
+
+![image](https://user-images.githubusercontent.com/63376112/170872908-cea03f95-6e9c-4cec-95d0-3c589c0c3005.png)
+![image](https://user-images.githubusercontent.com/63376112/170872729-02e76263-7860-4650-8747-0c128294eee2.png)
+![image](https://user-images.githubusercontent.com/63376112/170873469-9fba760b-d4b2-4188-8693-0502ccdbf403.png)
+![image](https://user-images.githubusercontent.com/63376112/170872808-7b537575-afec-404e-ad3d-aeea6205256e.png)
+![image](https://user-images.githubusercontent.com/63376112/170872563-6b2f4984-1d8e-4729-ab67-1b675974a0ff.png) 
+![image](https://user-images.githubusercontent.com/63376112/170872724-a89a8bcc-2f11-4490-a084-59aca513ece9.png)
+![image](https://user-images.githubusercontent.com/63376112/170873504-fd016126-9f6a-42bc-8e20-ee6eb73ff9c0.png)
+
+---
+
+![image](https://user-images.githubusercontent.com/63376112/170873623-e50baf67-2baa-4721-9b86-d92d7df91cd4.png)
+![image](https://user-images.githubusercontent.com/63376112/170872729-02e76263-7860-4650-8747-0c128294eee2.png)
+![image](https://user-images.githubusercontent.com/63376112/170873469-9fba760b-d4b2-4188-8693-0502ccdbf403.png)
+![image](https://user-images.githubusercontent.com/63376112/170872808-7b537575-afec-404e-ad3d-aeea6205256e.png)
+![image](https://user-images.githubusercontent.com/63376112/170872908-cea03f95-6e9c-4cec-95d0-3c589c0c3005.png)
+![image](https://user-images.githubusercontent.com/63376112/170872724-a89a8bcc-2f11-4490-a084-59aca513ece9.png)
+![image](https://user-images.githubusercontent.com/63376112/170873538-4ae542f4-1c0b-40fa-8f10-2df65dcdfe5b.png)
+
+
 
 
 
