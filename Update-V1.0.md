@@ -94,7 +94,19 @@ Existem 2 tipos de Separadores de Gemas:
 
 **( 1x Barra de Ferro )**
 
+![image](https://user-images.githubusercontent.com/63376112/170872046-d160ff22-352c-4540-8c35-0d06f8b075b5.png)
 
+- Separador de Gemas de Diamante
+
+**( 4x Pepitas de Ferro )**
+
+**( 1x Diamante )**
+
+![image](https://user-images.githubusercontent.com/63376112/170872319-3585658b-ef33-4562-ac39-1375f6f1037e.png)
+
+---
+
+Separador de Gemas de Ferro + Gema Tier II = Gema Tier I + 1 Fragmento de Netherita
 
 ## Créditos
 
