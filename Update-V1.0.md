@@ -63,8 +63,15 @@ Ao combinar uma gema com um **Separador de Gemas**, é retornado uma gema de *Ti
 
 Existem 2 tipos de Separadores de Gemas:
 
+1. Separador de Gema de Ferro
 
-## Créditos:
+![image](https://user-images.githubusercontent.com/63376112/170871334-7a4be2e7-c830-48ae-af0b-27aa3ee5fdff.png)
+
+2. Separador de Gema de Diamante
+
+![image](https://user-images.githubusercontent.com/63376112/170871373-4a1b116c-6414-45e1-8a6b-bb0aa0d9ee9b.png)
+
+## Créditos
 
 * Conceito: piraloco
 * Criação da Datapack: piraloco
